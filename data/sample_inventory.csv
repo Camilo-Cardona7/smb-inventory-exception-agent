@@ -1,0 +1,8 @@
+movement_id,sku,item_name,category,current_stock,reorder_point,unit_cost_usd,historical_avg_cost_usd,supplier_lead_time_days
+MOV-1001,TRM-BTN-04,Mother of Pearl Shirt Buttons (Pack 100),Raw Material,45,150,4.20,4.10,5
+MOV-1002,TRM-COL-12,Structured Cotton Collar - White M,Raw Material,-12,80,2.50,2.45,7
+MOV-1003,FAB-POP-01,Combed Poplin Fabric Roll (50m),Raw Material,18,15,145.00,142.00,10
+MOV-1004,FIN-SH-202,Slim Fit Oxford Shirt - Blue L,Finished Goods,210,100,18.50,18.00,0
+MOV-1005,TRM-ZIP-09,Invisible Nylon Zipper 20cm,Raw Material,30,100,1.95,1.10,4
+MOV-1005,TRM-ZIP-09,Invisible Nylon Zipper 20cm,Raw Material,30,100,1.95,1.10,4
+MOV-1006,PKG-BOX-01,Branded Kraft Shipping Box,Packaging,95,200,0.85,0.82,3
